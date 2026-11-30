@@ -543,40 +543,22 @@ body {
 }
 
 .preview-astro {
+    padding: 0;
     background: #0b132b;
-    color: var(--branco);
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: space-between;
+    overflow: hidden;
 }
 
-.astro-top {
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
-    color: #93c5fd;
-}
-
-.astro-title {
-    font-size: 1.9rem;
-    font-weight: 900;
-    line-height: 1.05;
-    color: var(--verde-lima);
-}
-
-.astro-bottom {
+.project-img {
     width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 0.7rem;
-    letter-spacing: 0.06em;
-    color: #cbd5e1;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 20%;
+    transition: transform 0.3s ease;
 }
 
-.astro-arrow {
-    color: var(--verde-lima);
-    font-size: 1.1rem;
-    font-weight: bold;
+.project-card:hover .project-img {
+    transform: scale(1.04);
 }
 
 .project-body {
