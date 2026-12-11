@@ -1,3 +1,5 @@
+document.documentElement.classList.add("js-anim");
+
 document.addEventListener("DOMContentLoaded", () => {
     // 1. Modo Escuro (Azul -> Roxo) com salvamento no navegador
     const themeToggle = document.getElementById("theme-toggle");
@@ -99,7 +101,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             if (!isDeleting && charIndex === currentPhrase.length) {
                 isDeleting = true;
-                speed = 2200; // Pausa com a frase completa
+                speed = 2200;
             } else if (isDeleting && charIndex === 0) {
                 isDeleting = false;
                 phraseIndex = (phraseIndex + 1) % phrases.length;
@@ -111,7 +113,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         setTimeout(typeLoop, 2500);
     }
-});// 5. Botão de copiar e-mail com feedback visual
+
+    // 5. Botão de copiar e-mail com feedback visual
     const copyEmailBtn = document.getElementById("copy-email-btn");
     if (copyEmailBtn) {
         copyEmailBtn.addEventListener("click", async () => {
@@ -126,3 +129,4 @@ document.addEventListener("DOMContentLoaded", () => {
             }
         });
     }
+});
