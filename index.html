@@ -20,7 +20,12 @@
                 <a href="#contato">Contato</a>
             </nav>
 
-            <a href="#contato" class="btn btn-dark btn-sm">Vamos conversar ↗</a>
+            <div class="topbar-actions">
+                <button id="theme-toggle" class="theme-btn" type="button" aria-label="Alternar modo escuro" title="Alternar tema">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <a href="#contato" class="btn btn-dark btn-sm">Vamos conversar <span class="arrow-diag">↗</span></a>
+            </div>
         </div>
     </header>
 
@@ -29,12 +34,12 @@
         <section class="hero">
             <div class="container hero-grid">
                 <div class="hero-content">
-                    <span class="badge">● EM BUSCA DO PRIMEIRO ESTÁGIO</span>
+                    <span class="badge"><span class="pulse-dot">●</span> EM BUSCA DO PRIMEIRO ESTÁGIO</span>
                     <p class="eyebrow">NICOLAS DA SILVA SANTOS</p>
 
                     <h1>
                         Ideias em teste.<br>
-                        <span class="text-blue">Futuro em<br>construção.</span>
+                        <span class="text-accent">Futuro em<br>construção.</span>
                     </h1>
 
                     <p class="hero-subtitle">
@@ -42,8 +47,8 @@
                     </p>
 
                     <div class="hero-actions">
-                        <a href="#projetos" class="btn btn-blue">Explorar projetos ↗</a>
-                        <a href="#sobre" class="btn btn-outline">Sobre mim ↓</a>
+                        <a href="#projetos" class="btn btn-accent">Explorar projetos <span class="arrow-diag">↗</span></a>
+                        <a href="#sobre" class="btn btn-outline">Sobre mim <span class="arrow-down">↓</span></a>
                     </div>
 
                     <p class="hero-meta">NITERÓI, RJ &nbsp;|&nbsp; APRENDIZADO CONTÍNUO</p>
@@ -53,7 +58,7 @@
                     <div class="code-card">
                         <div class="code-card-top">
                             <span>01 / LAB CRIATIVO</span>
-                            <span class="status-pill">● EXPLORANDO</span>
+                            <span class="status-pill"><span class="pulse-dot">●</span> EXPLORANDO</span>
                         </div>
 
                         <span class="float-tag">FOCO EM ESTÁGIO</span>
@@ -61,11 +66,11 @@
                         <div class="code-symbol">&lt;n/&gt;</div>
 
                         <div class="terminal-box">
-                            <p class="terminal-line">&gt; aprendendo a cada projeto_</p>
+                            <p class="terminal-line">&gt; aprendendo a cada projeto<span class="cursor">_</span></p>
                             <div class="terminal-tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
+                                <span>NEXT.JS</span>
                                 <span>JAVASCRIPT</span>
+                                <span>HTML &amp; CSS</span>
                             </div>
                         </div>
 
@@ -83,11 +88,12 @@
             <div class="container tech-strip-inner">
                 <span class="tech-label">TECNOLOGIAS<br>QUE EXPLORO</span>
                 <ul class="tech-list">
+                    <li>Next.js</li>
+                    <li>JavaScript</li>
                     <li>HTML</li>
                     <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li>C</li>
                     <li>SQL</li>
+                    <li>C</li>
                     <li>AWS</li>
                 </ul>
             </div>
@@ -96,16 +102,16 @@
         <!-- SOBRE MIM -->
         <section id="sobre" class="about-section">
             <div class="container about-grid">
-                <div class="about-text">
+                <div class="about-text reveal">
                     <span class="section-tag">01 / SOBRE MIM</span>
                     <h2>Uma base prática.<br>Muitas possibilidades.</h2>
                     <p>
-                        Estudante de Sistemas de Informação em Niterói - RJ, com sólida base prática em hardware, montagem e manutenção de computadores, além de conhecimentos em programação estruturada (C). Atualmente, estou a expandir os meus horizontes em desenvolvimento web, SQL, conceitos de AWS e cibersegurança através de projetos e estudos autónomos. Procuro a minha primeira oportunidade de estágio em TI para somar em equipe, acelerar a minha experiência prática e contribuir com dedicação.
+                        Estudante de Sistemas de Informação em Niterói - RJ, com sólida base prática em hardware, montagem e manutenção de computadores, além de conhecimentos em programação estruturada (C). Atualmente, estou expandindo meus horizontes em desenvolvimento web full-stack, SQL, conceitos de AWS e cibersegurança por meio de projetos e estudos autônomos. Busco minha primeira oportunidade de estágio em TI para somar em equipe, acelerar minha experiência prática e contribuir com dedicação.
                     </p>
                 </div>
 
                 <div class="about-cards">
-                    <article class="mini-card">
+                    <article class="mini-card reveal" style="--delay: 0.1s">
                         <span class="mini-icon">01</span>
                         <div>
                             <h3>Da máquina à lógica</h3>
@@ -113,15 +119,15 @@
                         </div>
                     </article>
 
-                    <article class="mini-card">
+                    <article class="mini-card reveal" style="--delay: 0.2s">
                         <span class="mini-icon">02</span>
                         <div>
                             <h3>Construindo na prática</h3>
-                            <p>Programação estruturada em C e desenvolvimento web.</p>
+                            <p>Programação estruturada em C e desenvolvimento web com Next.js e JavaScript.</p>
                         </div>
                     </article>
 
-                    <article class="mini-card">
+                    <article class="mini-card reveal" style="--delay: 0.3s">
                         <span class="mini-icon">03</span>
                         <div>
                             <h3>Expandindo horizontes</h3>
@@ -135,7 +141,7 @@
         <!-- PROJETOS -->
         <section id="projetos" class="projects-section">
             <div class="container">
-                <div class="section-header">
+                <div class="section-header reveal">
                     <div>
                         <span class="section-tag">02 / PROJETOS</span>
                         <h2>Aprendizado que ganha forma.</h2>
@@ -147,7 +153,45 @@
 
                 <div class="projects-grid">
                     <!-- Projeto 1 -->
-                    <article class="project-card">
+                    <article class="project-card reveal" style="--delay: 0.05s">
+                        <div class="project-preview preview-spotify">
+                            <img src="logoSpotify.png" alt="Ícone do Spotify Organizador" class="project-img spotify-img">
+                        </div>
+
+                        <div class="project-body">
+                            <h3>Spotify Organizador</h3>
+                            <p>Aplicação full-stack que analisa músicas curtidas, identifica micro-nichos sonoros com IA e gera playlists privadas automaticamente via OAuth 2.0 e JSON estruturado.</p>
+                            <div class="project-stack">NEXT.JS &nbsp;/&nbsp; SPOTIFY API &nbsp;/&nbsp; GEMINI AI</div>
+                            <div class="project-footer">
+                                <a href="https://github.com/nicolasss1604-droid" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    Ver no GitHub
+                                </a>
+                                <span class="project-arrow">↗</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 2 -->
+                    <article class="project-card reveal" style="--delay: 0.15s">
+                        <div class="project-preview preview-astro">
+                            <img src="logoJetpack.png" alt="Logo do jogo AstroJetpack" class="project-img">
+                        </div>
+
+                        <div class="project-body">
+                            <h3>Projeto AstroJetpack</h3>
+                            <p>Jogo usando JavaScript, HTML e CSS.</p>
+                            <div class="project-stack">HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; JAVASCRIPT</div>
+                            <div class="project-footer">
+                                <a href="https://nicolasss1604-droid.github.io/Projeto-Game-Web-AstroRocket/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                    Ver no GitHub
+                                </a>
+                                <span class="project-arrow">↗</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Projeto 3 -->
+                    <article class="project-card reveal" style="--delay: 0.25s">
                         <div class="project-preview preview-portfolio">
                             <div class="mini-browser">
                                 <div class="browser-dots">
@@ -176,32 +220,14 @@
                             </div>
                         </div>
                     </article>
-
-                    <!-- Projeto 2 -->
-                    <article class="project-card">
-                        <div class="project-preview preview-astro">
-                            <img src="logoJetpack.png" alt="Logo do jogo AstroJetpack" class="project-img">
-                        </div>
-
-                        <div class="project-body">
-                            <h3>Projeto AstroJetpack</h3>
-                            <p>Jogo usando JavaScript, HTML e CSS.</p>
-                            <div class="project-stack">HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; JAVASCRIPT</div>
-                            <div class="project-footer">
-                                <a href="https://nicolasss1604-droid.github.io/Projeto-Game-Web-AstroRocket/" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    Ver no GitHub
-                                </a>
-                                <span class="project-arrow">↗</span>
-                            </div>
-                        </div>
-                    </article>
                 </div>
             </div>
         </section>
 
         <!-- CONTATO -->
+      <!-- CONTATO -->
         <section id="contato" class="contact-section">
-            <div class="container contact-grid">
+            <div class="container contact-grid reveal">
                 <div class="contact-left">
                     <span class="section-tag light">03 / CONTATO</span>
                     <h2>Vamos construir<br>o próximo passo?</h2>
@@ -213,11 +239,21 @@
 
                 <div class="contact-right">
                     <span class="contact-label">UMA MENSAGEM PODE SER O COMEÇO</span>
-                    <a href="mailto:nicolasss1604@gmail.com" class="email-display">nicolasss1604@gmail.com</a>
+                    <a href="mailto:nicolasss1604@gmail.com?subject=Oportunidade%20de%20Est%C3%A1gio%20%2F%20Contato%20-%20Portf%C3%B3lio&body=Ol%C3%A1%20Nicolas%2C%0A%0AVi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade." class="email-display">nicolasss1604@gmail.com</a>
 
-                    <a href="mailto:nicolasss1604@gmail.com" class="btn-lime">
-                        Enviar um e-mail <span>↗</span>
-                    </a>
+                    <div class="contact-actions">
+                        <a href="mailto:nicolasss1604@gmail.com?subject=Oportunidade%20de%20Est%C3%A1gio%20%2F%20Contato%20-%20Portf%C3%B3lio&body=Ol%C3%A1%20Nicolas%2C%0A%0AVi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade." class="btn-lime">
+                            Enviar um e-mail <span class="arrow-diag">↗</span>
+                        </a>
+
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nicolasss1604@gmail.com&su=Oportunidade%20de%20Est%C3%A1gio%20%2F%20Contato%20-%20Portf%C3%B3lio&body=Ol%C3%A1%20Nicolas%2C%0A%0AVi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade." target="_blank" rel="noopener noreferrer" class="btn-ghost-light">
+                            Abrir no Gmail <span class="arrow-diag">↗</span>
+                        </a>
+
+                        <button type="button" id="copy-email-btn" class="btn-ghost-light">
+                            Copiar e-mail
+                        </button>
+                    </div>
 
                     <div class="social-links">
                         <a href="https://github.com/nicolasss1604-droid/nicolasss1604-droid.github.io" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -228,15 +264,3 @@
                 </div>
             </div>
         </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer-inner">
-            <span class="brand-footer">Nicolas<span>.</span></span>
-            <p>© 2026 Nicolas da Silva Santos</p>
-            <span class="footer-tagline">CURIOSIDADE · PRÁTICA · EVOLUÇÃO</span>
-        </div>
-    </footer>
-
-</body>
-</html>
